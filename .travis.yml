@@ -1,0 +1,13 @@
+script:
+- |
+  git remote remove origin
+  git remote add origin https://$GITHUB_API_KEY@github.com/zachowj/node-red-contrib-home-assistant-websocket-wiki.git > /dev/null 2>&1
+  git remote add upstream https://$GITHUB_API_KEY@github.com/zachowj/node-red-contrib-home-assistant-websocket-wiki.git > /dev/null 2>&1
+  git fetch origin
+  git fetch upstream
+  git merge upstream/master --no-edit
+  git push origin HEAD:master > /dev/null 2>&1
+  git push upstream HEAD:master > /dev/null 2>&1
+env:
+  matrix:
+    secure: NncxftXC5Ze9gIg9xypRvgk7UCFjGq6rnn9JKdY8GzJxKZRWEeGW/m9YT12TRsAK+TtvgjmebsMa7ttSRsC9OcEGeW7VYaM47cHIG0d5p4EsoMN9KF8bNgMqo4y6FMRG5j/39wWH7mCKlnwuLkR3SNVeV4Tel08gCauy/XoCFjGRLmfaD57LBiy3MRG8uPv+0VBDTY+2p/9Dg9CqKFD2pyott88FlNeLkk3fXKxKPR0P5w1ML+bOMNkEUGWH/3794brxvcLLitTw4Cp68AO3+w9C8ewciLDnAD8HvIUV5pnx9Kfbt0aSvLY2z4o1nwYvZC1ifTaBcCq9wCLXiLPAct6f/CLSp2CYzudPjmSBHyTSCNcelguFPt8VNKPOmddqW0a1HxW7vZdO7c9TqETeTryEYxXU59BwYuJcH0skhd4fDw5xuFZi8GshqOcSk8I9y8j67pNOYh/s4HLtm/fPPe/+d/9TEXfJ3D9CsUiQEjMZ/jrjemQvUiJcmt6HRT69EkUmadEqJCtnmOAmBuFCLcTLLSjAh4rLBTfiPdBPtBFM/JF9RlXNEcO+16YFxbGA09730w3LLP5jIORcL9MLPVOSpqf4NtAyMqyfiZQ2hQIjjQYiFjydin4X928Qp/1YALSDOE5q6Fe4vK7BxFryDjXOiC87YibJDev2Oelm6pc=
