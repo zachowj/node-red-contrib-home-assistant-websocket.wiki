@@ -35,6 +35,7 @@ Unchecking 'Override Topic' and 'Override Payload' doesn't work in node-red-cont
 ```
 
 [node-red-contrib-home-assistant-websocket](https://github.com/zachowj/node-red-contrib-home-assistant-websocket) v0.1.1
+
 ```
 {
   "topic": "sun.sun",
